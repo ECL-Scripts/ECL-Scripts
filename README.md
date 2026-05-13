@@ -1,16 +1,126 @@
-## Hi there 👋
+# ECL Scripts
 
-<!--
-**ECL-Scripts/ECL-Scripts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+Premium FiveM development focused on modern UI, optimized systems and immersive roleplay experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## About ECL
+
+ECL Scripts is a modern FiveM development project focused on building a connected ecosystem of high-quality resources.
+
+Our goal is to create systems that share the same:
+
+* clean design language
+* optimized performance
+* modern user experience
+* immersive interactions
+* scalable architecture
+
+Rather than creating isolated scripts, ECL focuses on building an ecosystem where every resource integrates naturally with the others.
+
+---
+
+# Current Ecosystem
+
+## UI Systems
+
+* ECL-Notify
+* ECL-Progressbar
+* ECL-TextUI
+* ECL-RadialMenu
+
+## Upcoming Projects
+
+* ECL-Target
+* ECL-Dispatch
+* ECL-Garages
+* ECL-Housing
+* ECL-Inventory
+
+---
+
+# Features
+
+* Modern and minimal UI
+* Optimized performance
+* Framework support
+* Inventory integrations
+* Vehicle key integrations
+* Advanced interaction systems
+* Clean and scalable architecture
+* Premium user experience
+
+---
+
+# Design Philosophy
+
+ECL resources are built around a clean and premium visual identity.
+
+The ecosystem focuses on:
+
+* dark minimal interfaces
+* subtle animations
+* smooth interactions
+* consistent styling
+* immersive roleplay systems
+
+Every project is designed to feel connected and visually consistent.
+
+---
+
+# Technologies
+
+* Lua
+* JavaScript
+* HTML
+* CSS
+* FiveM Natives
+* NUI Development
+
+---
+
+# Community
+
+Join the ECL community for:
+
+* support
+* previews
+* updates
+* suggestions
+* upcoming releases
+
+## Discord
+
+https://discord.gg/tBkbfATVrz
+
+---
+
+# Preview
+
+> Screenshots, videos and previews will be added soon.
+
+---
+
+# Vision
+
+ECL aims to become a complete ecosystem for modern FiveM roleplay servers.
+
+Focused on:
+
+* immersion
+* performance
+* modern UI/UX
+* ecosystem integration
+* long-term scalability
+
+---
+
+<div align="center">
+
+ECL Scripts • Premium FiveM Development
+
+</div>
