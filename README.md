@@ -1,3 +1,5 @@
+<img width="1536" height="1024" alt="Logo" src="https://github.com/user-attachments/assets/c6e24b3e-4fb2-4269-8f91-151c229eb24e" />
+
 # ECL Scripts
 
 <div align="center">
